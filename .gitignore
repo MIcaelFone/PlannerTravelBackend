@@ -1,0 +1,64 @@
+ # Build results
+ bin/
+ obj/
+ out/
+ 
+ # Visual Studio / Rider
+ .vs/
+ .idea/
+ *.suo
+ *.user
+ *.userosscache
+ *.sln.docstates
+ 
+ # Rider / JetBrains
+ *.iml
+ *.ipr
+ *.iws
+ 
+ # Build artifacts
+ *.dll
+ *.exe
+ *.pdb
+ *.cache
+ *.log
+ *.vspscc
+ *.vssscc
+ 
+ # User-specific files
+ *.swp
+ *.bak
+ *.ncb
+ *.local
+ *.dbmdl
+ *.dbproj.schemaview
+ *.jfm
+ 
+ # OS generated files
+ .DS_Store
+ Thumbs.db
+ 
+ # Entity Framework Core Migrations (se você quiser ignorar snapshots)
+ *Migrations/
+ 
+ # Test results
+ TestResults/
+ *.trx
+ *.coverage
+ *.coveragexml
+ 
+ # Packages
+ *.nupkg
+ *.snupkg
+ # Se usar NuGet local
+ packages/
+ # Se quiser baixar via restore
+ !**/packages/build/
+ *.lock.json
+ 
+ # Logs
+ *.log
+ 
+ # Configs locais (cuidado: pode conter segredos)
+ appsettings.Development.json
+ appsettings.Local.json
